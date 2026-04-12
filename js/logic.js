@@ -7,9 +7,12 @@ function withDrawal() {
 
     }else if(withdrawal > balance){
         document.getElementById("withDrawal").textContent = "Deny"
+    }
         
+    if(withdrawal < 0){
+        document.getElementById("withDrawal").textContent = "blocked"
+
     }else{
         document.getElementById("withDrawal").textContent = "Approved"
     }
 }
- 
